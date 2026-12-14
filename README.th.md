@@ -57,7 +57,7 @@ pack นี้เติมชิ้นที่ขาด: **`Trellis2EncodeMesh`
 ## ติดตั้ง
 
 1. ใช้ ComfyUI **0.48 ขึ้นไป** (ตัว node ใช้กับ 0.45 ได้ ดู[วิธี setup](docs/setup.md#run))
-2. `cd ComfyUI/custom_nodes && git clone https://github.com/poppod56/ComfyUI-Hunyuan-Trellis2-ROCm` แล้ว restart
+2. `cd ComfyUI/custom_nodes && git clone https://github.com/poppod-studio/ComfyUI-Hunyuan-Trellis2-ROCm` แล้ว restart
 3. ดาวน์โหลด model ตามรายการใน [docs/setup.md](docs/setup.md#download-the-models) ไฟล์ที่ต้องโหลดเพิ่มจาก template TRELLIS.2 / Hunyuan
    ของ ComfyUI มีแค่ `shape_enc_next_dc_f16c32_fp16.safetensors` ของ Microsoft → `models/vae/`
 4. เปิด `example_workflows/hunyuan21_trellis2_texture_quality.json` เลือกรูป แล้วกด Queue

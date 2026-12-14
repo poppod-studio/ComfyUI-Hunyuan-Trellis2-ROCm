@@ -7,7 +7,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/poppod56/ComfyUI-Hunyuan-Trellis2-ROCm"
+Repository = "https://github.com/poppod-studio/ComfyUI-Hunyuan-Trellis2-ROCm"
 
 [tool.comfy]
 PublisherId = ""

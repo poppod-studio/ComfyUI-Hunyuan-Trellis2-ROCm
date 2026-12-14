@@ -16,7 +16,7 @@ Clone into `ComfyUI/custom_nodes` and restart ComfyUI:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/poppod56/ComfyUI-Hunyuan-Trellis2-ROCm
+git clone https://github.com/poppod-studio/ComfyUI-Hunyuan-Trellis2-ROCm
 ```
 
 ComfyUI Desktop on Windows keeps its install under

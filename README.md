@@ -57,7 +57,7 @@ Details and raw data: [docs/benchmarks.md](docs/benchmarks.md).
 ## Install
 
 1. ComfyUI **0.48+** (the nodes also work on 0.45; see [setup](docs/setup.md#run)).
-2. `cd ComfyUI/custom_nodes && git clone https://github.com/poppod56/ComfyUI-Hunyuan-Trellis2-ROCm` and restart.
+2. `cd ComfyUI/custom_nodes && git clone https://github.com/poppod-studio/ComfyUI-Hunyuan-Trellis2-ROCm` and restart.
 3. Download the models listed in [docs/setup.md](docs/setup.md#download-the-models). The only extra file compared with
    ComfyUI's own TRELLIS.2 / Hunyuan templates is Microsoft's `shape_enc_next_dc_f16c32_fp16.safetensors` → `models/vae/`.
 4. Load `example_workflows/hunyuan21_trellis2_texture_quality.json`, choose an image, queue.
