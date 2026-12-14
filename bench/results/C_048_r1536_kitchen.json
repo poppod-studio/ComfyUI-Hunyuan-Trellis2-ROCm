@@ -1,0 +1,107 @@
+{
+ "label": "C_048_r1536_kitchen",
+ "prompt_id": "cd8a545f-e244-4d99-9a63-080c2d7af60c",
+ "api": "api_hunyuan21_onepass.json",
+ "start": "2026-12-14 17:56:46",
+ "nodes": [
+  {
+   "id": "37",
+   "class": "ModelAttentionBackend",
+   "sec": 0.0
+  },
+  {
+   "id": "25",
+   "class": "KSampler",
+   "sec": 121.3
+  },
+  {
+   "id": "26",
+   "class": "VaeDecodeTextureTrellis",
+   "sec": 10.1
+  },
+  {
+   "id": "29",
+   "class": "BakeTextureFromVoxel",
+   "sec": 13.8
+  },
+  {
+   "id": "30",
+   "class": "PreviewImage",
+   "sec": 0.2
+  },
+  {
+   "id": "31",
+   "class": "ApplyTextureToMesh",
+   "sec": 0.0
+  },
+  {
+   "id": "32",
+   "class": "ApplyMeshTransform",
+   "sec": 0.0
+  },
+  {
+   "id": "33",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "34",
+   "class": "SaveGLB",
+   "sec": 0.8
+  }
+ ],
+ "ram_min_gb": 17.19,
+ "vram_min_gb": 4.52,
+ "ollama_seen": [],
+ "guard_tripped": false,
+ "outputs": {
+  "17": {
+   "text": [
+    "dual grid: 144880 tris -> 10898304 voxels; latent tokens 42253 at 96^3; dual grid 72.0s, encode 12.7s; latent mean|std -0.002|0.911"
+   ]
+  },
+  "5": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_puzvr_00001_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 1024,
+      "height": 1024
+     }
+    }
+   ]
+  },
+  "30": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_fpmbp_00002_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 2048,
+      "height": 2048
+     }
+    }
+   ]
+  },
+  "34": {
+   "3d": [
+    {
+     "filename": "bench_C_048_r1536_kitchen_hunyuan21_onepass_00001_.glb",
+     "subfolder": "3d",
+     "type": "output"
+    }
+   ],
+   "camera_info": [
+    null
+   ],
+   "model_3d_info": []
+  }
+ },
+ "status": "success",
+ "total_sec": 146.6
+}

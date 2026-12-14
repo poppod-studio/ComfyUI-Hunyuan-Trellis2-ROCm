@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-hunyuan-trellis2-rocm"
+description = "Paint TRELLIS.2 PBR textures onto any mesh (e.g. Hunyuan3D 2.1 shapes) with ComfyUI's native nodes. Pure PyTorch: no compiled extensions, runs on AMD ROCm."
+version = "0.1.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/poppod56/ComfyUI-Hunyuan-Trellis2-ROCm"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Hunyuan3D + TRELLIS.2 texture (ROCm)"
+Icon = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

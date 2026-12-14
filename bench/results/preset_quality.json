@@ -1,0 +1,132 @@
+{
+ "label": "preset_quality",
+ "prompt_id": "91fc4841-53d5-41a9-90e0-0d4a8cebd821",
+ "api": "example_workflows/api/hunyuan21_trellis2_texture_quality.json",
+ "start": "2026-12-14 18:44:38",
+ "nodes": [
+  {
+   "id": "16",
+   "class": "Trellis2EncodeMesh",
+   "sec": 111.5
+  },
+  {
+   "id": "17",
+   "class": "PreviewAny",
+   "sec": 0.0
+  },
+  {
+   "id": "18",
+   "class": "VaeDecodeShapeTrellis",
+   "sec": 8.2
+  },
+  {
+   "id": "24",
+   "class": "Trellis2TextureStage",
+   "sec": 0.0
+  },
+  {
+   "id": "25",
+   "class": "KSampler",
+   "sec": 125.4
+  },
+  {
+   "id": "26",
+   "class": "VaeDecodeTextureTrellis",
+   "sec": 10.2
+  },
+  {
+   "id": "27",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "28",
+   "class": "UnwrapMesh",
+   "sec": 55.9
+  },
+  {
+   "id": "29",
+   "class": "BakeTextureFromVoxel",
+   "sec": 16.2
+  },
+  {
+   "id": "30",
+   "class": "PreviewImage",
+   "sec": 0.2
+  },
+  {
+   "id": "31",
+   "class": "ApplyTextureToMesh",
+   "sec": 0.0
+  },
+  {
+   "id": "32",
+   "class": "ApplyMeshTransform",
+   "sec": 0.0
+  },
+  {
+   "id": "33",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "34",
+   "class": "SaveGLB",
+   "sec": 0.6
+  }
+ ],
+ "ram_min_gb": 7.11,
+ "vram_min_gb": 4.52,
+ "ollama_seen": [],
+ "guard_tripped": false,
+ "outputs": {
+  "5": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_pliqc_00001_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 1024,
+      "height": 1024
+     }
+    }
+   ]
+  },
+  "17": {
+   "text": [
+    "dual grid: 144865 tris -> 10894051 voxels; latent tokens 42224 at 96^3; dual grid 80.5s, encode 30.9s; latent mean|std -0.001|0.925"
+   ]
+  },
+  "30": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_hqmtb_00002_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 2048,
+      "height": 2048
+     }
+    }
+   ]
+  },
+  "34": {
+   "3d": [
+    {
+     "filename": "bench_preset_quality_hunyuan21_trellis2_00001_.glb",
+     "subfolder": "3d",
+     "type": "output"
+    }
+   ],
+   "camera_info": [
+    null
+   ],
+   "model_3d_info": []
+  }
+ },
+ "status": "success",
+ "total_sec": 328.7
+}

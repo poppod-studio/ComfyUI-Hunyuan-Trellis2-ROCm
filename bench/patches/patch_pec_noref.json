@@ -1,0 +1,1 @@
+{"28": {"segmenter": "pec"}, "29": {"class_type": "BakeTextureFromVoxel", "inputs": {"mesh": ["28", 0], "voxel_colors": ["26", 0], "texture_size": 2048}, "_meta": {"title": "BakeTextureFromVoxel"}}, "19": null}

@@ -1,0 +1,1 @@
+{"35": {"class_type": "DecimateMesh", "inputs": {"mesh": ["16", 1], "target_face_count": 40000, "placement_mode": "midpoint"}, "_meta": {"title": "DecimateMesh (unwrap copy)"}}, "27": {"mesh": ["35", 0]}, "28": {"segmenter": "pec"}}

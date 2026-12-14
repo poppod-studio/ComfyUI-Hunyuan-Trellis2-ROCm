@@ -1,0 +1,36 @@
+{
+ "16": {
+  "resolution": "1024"
+ },
+ "28": {
+  "segmenter": "pec"
+ },
+ "19": null,
+ "36": {
+  "class_type": "BlockSparseAttention",
+  "inputs": {
+   "model": [
+    "20",
+    0
+   ],
+   "selection": "spark-attn",
+   "selection.keep_percent": 20.0,
+   "start_percent": 0.0,
+   "end_percent": 1.0,
+   "dense_blocks": "",
+   "min_tokens": 12288,
+   "extra_tokens": 256,
+   "sink_conditioning": "exact_kv_and_rows",
+   "verbose": true
+  },
+  "_meta": {
+   "title": "Model Sparse Attention"
+  }
+ },
+ "25": {
+  "model": [
+   "36",
+   0
+  ]
+ }
+}

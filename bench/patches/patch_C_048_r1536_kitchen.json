@@ -1,0 +1,28 @@
+{
+ "16": {
+  "resolution": "1536"
+ },
+ "28": {
+  "segmenter": "pec"
+ },
+ "19": null,
+ "37": {
+  "class_type": "ModelAttentionBackend",
+  "inputs": {
+   "model": [
+    "20",
+    0
+   ],
+   "attention": "comfy kitchen attention"
+  },
+  "_meta": {
+   "title": "Model Attention Backend"
+  }
+ },
+ "25": {
+  "model": [
+   "37",
+   0
+  ]
+ }
+}

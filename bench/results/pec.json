@@ -1,0 +1,115 @@
+{
+ "label": "pec",
+ "prompt_id": "ee0e405c-ecb9-436a-a93c-0821f9233d84",
+ "api": "api_hunyuan21_onepass.json",
+ "start": "2026-12-14 17:08:35",
+ "nodes": [
+  {
+   "id": "19",
+   "class": "SaveGLB",
+   "sec": 0.8
+  },
+  {
+   "id": "28",
+   "class": "UnwrapMesh",
+   "sec": 47.7
+  },
+  {
+   "id": "29",
+   "class": "BakeTextureFromVoxel",
+   "sec": 8.0
+  },
+  {
+   "id": "30",
+   "class": "PreviewImage",
+   "sec": 0.2
+  },
+  {
+   "id": "31",
+   "class": "ApplyTextureToMesh",
+   "sec": 0.0
+  },
+  {
+   "id": "32",
+   "class": "ApplyMeshTransform",
+   "sec": 0.0
+  },
+  {
+   "id": "33",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "34",
+   "class": "SaveGLB",
+   "sec": 0.7
+  }
+ ],
+ "ram_min_gb": 19.56,
+ "vram_min_gb": 4.68,
+ "ollama_seen": [],
+ "guard_tripped": false,
+ "outputs": {
+  "5": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_jentg_00001_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 1024,
+      "height": 1024
+     }
+    }
+   ]
+  },
+  "17": {
+   "text": [
+    "dual grid: 145075 tris -> 4885378 voxels; latent tokens 18568 at 64^3; dual grid 31.6s, encode 10.5s; latent mean|std 0.007|0.915"
+   ]
+  },
+  "19": {
+   "3d": [
+    {
+     "filename": "bench_pec_onepass_recon_check_00001_.glb",
+     "subfolder": "3d",
+     "type": "output"
+    }
+   ],
+   "camera_info": [
+    null
+   ],
+   "model_3d_info": []
+  },
+  "30": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_azphs_00002_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 2048,
+      "height": 2048
+     }
+    }
+   ]
+  },
+  "34": {
+   "3d": [
+    {
+     "filename": "bench_pec_hunyuan21_onepass_00001_.glb",
+     "subfolder": "3d",
+     "type": "output"
+    }
+   ],
+   "camera_info": [
+    null
+   ],
+   "model_3d_info": []
+  }
+ },
+ "status": "success",
+ "total_sec": 57.7
+}

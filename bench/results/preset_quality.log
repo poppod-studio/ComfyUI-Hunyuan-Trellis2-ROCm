@@ -1,0 +1,15 @@
+  111.5s  done  16 Trellis2EncodeMesh            111.5s  ram_min 7.11  vram_min 7.04
+  111.5s  done  17 PreviewAny                      0.0s  ram_min 7.11  vram_min 7.04
+  119.7s  done  18 VaeDecodeShapeTrellis           8.2s  ram_min 7.11  vram_min 7.04
+  119.7s  done  24 Trellis2TextureStage            0.0s  ram_min 7.11  vram_min 7.04
+  245.1s  done  25 KSampler                      125.4s  ram_min 7.11  vram_min 7.04
+  255.3s  done  26 VaeDecodeTextureTrellis        10.2s  ram_min 7.11  vram_min 4.52
+  255.5s  done  27 MeshSmoothNormals               0.2s  ram_min 7.11  vram_min 4.52
+  311.4s  done  28 UnwrapMesh                     55.9s  ram_min 7.11  vram_min 4.52
+  327.7s  done  29 BakeTextureFromVoxel           16.2s  ram_min 7.11  vram_min 4.52
+  327.8s  done  30 PreviewImage                    0.2s  ram_min 7.11  vram_min 4.52
+  327.9s  done  31 ApplyTextureToMesh              0.0s  ram_min 7.11  vram_min 4.52
+  327.9s  done  32 ApplyMeshTransform              0.0s  ram_min 7.11  vram_min 4.52
+  328.1s  done  33 MeshSmoothNormals               0.2s  ram_min 7.11  vram_min 4.52
+  328.7s  done  34 SaveGLB                         0.6s  ram_min 7.11  vram_min 4.52
+== preset_quality: success in 328.7s, RAM min 7.11 GiB, VRAM min 4.52 GiB -> ./bench/results/preset_quality.json

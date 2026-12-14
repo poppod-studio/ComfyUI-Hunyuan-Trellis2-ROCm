@@ -1,0 +1,132 @@
+{
+ "label": "E_048_r1024_pec",
+ "prompt_id": "75bf6857-2d44-4261-9e1d-130b25685a96",
+ "api": "api_hunyuan21_onepass.json",
+ "start": "2026-12-14 17:59:15",
+ "nodes": [
+  {
+   "id": "16",
+   "class": "Trellis2EncodeMesh",
+   "sec": 37.4
+  },
+  {
+   "id": "17",
+   "class": "PreviewAny",
+   "sec": 0.0
+  },
+  {
+   "id": "18",
+   "class": "VaeDecodeShapeTrellis",
+   "sec": 4.6
+  },
+  {
+   "id": "24",
+   "class": "Trellis2TextureStage",
+   "sec": 0.0
+  },
+  {
+   "id": "25",
+   "class": "KSampler",
+   "sec": 77.8
+  },
+  {
+   "id": "26",
+   "class": "VaeDecodeTextureTrellis",
+   "sec": 3.8
+  },
+  {
+   "id": "27",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "28",
+   "class": "UnwrapMesh",
+   "sec": 56.6
+  },
+  {
+   "id": "29",
+   "class": "BakeTextureFromVoxel",
+   "sec": 7.3
+  },
+  {
+   "id": "30",
+   "class": "PreviewImage",
+   "sec": 0.2
+  },
+  {
+   "id": "31",
+   "class": "ApplyTextureToMesh",
+   "sec": 0.0
+  },
+  {
+   "id": "32",
+   "class": "ApplyMeshTransform",
+   "sec": 0.0
+  },
+  {
+   "id": "33",
+   "class": "MeshSmoothNormals",
+   "sec": 0.2
+  },
+  {
+   "id": "34",
+   "class": "SaveGLB",
+   "sec": 0.7
+  }
+ ],
+ "ram_min_gb": 17.16,
+ "vram_min_gb": 5.36,
+ "ollama_seen": [],
+ "guard_tripped": false,
+ "outputs": {
+  "5": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_puzvr_00001_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 1024,
+      "height": 1024
+     }
+    }
+   ]
+  },
+  "17": {
+   "text": [
+    "dual grid: 144880 tris -> 4838442 voxels; latent tokens 18236 at 64^3; dual grid 32.3s, encode 5.1s; latent mean|std 0.007|0.979"
+   ]
+  },
+  "30": {
+   "images": [
+    {
+     "filename": "ComfyUI_temp_fpmbp_00003_.png",
+     "subfolder": "",
+     "type": "temp",
+     "metadata": {
+      "kind": "image",
+      "width": 2048,
+      "height": 2048
+     }
+    }
+   ]
+  },
+  "34": {
+   "3d": [
+    {
+     "filename": "bench_E_048_r1024_pec_hunyuan21_onepass_00001_.glb",
+     "subfolder": "3d",
+     "type": "output"
+    }
+   ],
+   "camera_info": [
+    null
+   ],
+   "model_3d_info": []
+  }
+ },
+ "status": "success",
+ "total_sec": 188.9
+}
